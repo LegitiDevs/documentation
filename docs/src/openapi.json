@@ -128,8 +128,8 @@
 		},
 		"/v4/players/search": {
 			"get": {
-				"operationId": "searchWorld",
-				"summary": "Search for worlds",
+				"operationId": "searchPlayers",
+				"summary": "Search for players",
 				"tags": ["players"],
 				"description": "Returns a list of players that is relevant to the search query. This searches the `name` field.",
 				"parameters": [
