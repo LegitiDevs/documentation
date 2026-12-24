@@ -44,6 +44,6 @@ Join our [Discord server](https://discord.com/invite/gnk7ZtBSjZ) if you have any
 
 LegitiDevs is supported by SkyeNetwork and we use Pyro as our host. 
 
-You can support us by [donating](https://legiti.dev/donate) or using our code: [GEYS1ZIJ on Pyro](https://pyro.host/r/skylar).
+You can support us by [donating](https://legiti.dev/donate) or using our code: [SKYLAR on Pyro](https://pyro.host/r/skylar).
 
-[![Use code GEYS1ZIJ on Pyro](/assets/pyro_ad.png)](https://pyro.host/r/skylar)
+[![Use code SKYLAR on Pyro](/assets/pyro_ad.png)](https://pyro.host/r/skylar)
