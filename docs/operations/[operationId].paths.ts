@@ -1,15 +1,17 @@
-import { usePaths } from 'vitepress-openapi'
-import spec from '../src/openapi.json' with { type: "json" }
+import { usePaths } from "vitepress-openapi";
+const spec = await (await fetch("https://api.legiti.dev/openapi")).json();
 
 export default {
-    paths() {
-        return usePaths({ spec }).getPathsByVerbs().map(({ operationId, summary }) => {
-            return {
-                params: {
-                    operationId,
-                    pageTitle: `${summary} | Legitimoose API`,
-                },
-            }
-        })
-    },
-}
+  paths() {
+    return usePaths({ spec })
+      .getPathsByVerbs()
+      .map(({ operationId, summary }) => {
+        return {
+          params: {
+            operationId,
+            pageTitle: `${summary} | Legitimoose API`,
+          },
+        };
+      });
+  },
+};
